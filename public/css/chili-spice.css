@@ -1,0 +1,118 @@
+:root {
+    --chili-primary: #CD1C18;
+    --chili-soft: #FFA896;
+    --chili-dark: #9B1313;
+    --chili-deep: #38000A;
+    --neutral-bg: #F8F9FA;
+    --neutral-text: #212529;
+}
+
+body {
+    background-color: var(--neutral-bg);
+    color: var(--neutral-text);
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+.bg-chili-deep {
+    background-color: var(--chili-deep) !important;
+}
+
+.bg-chili-primary {
+    background-color: var(--chili-primary) !important;
+}
+
+.bg-chili-soft {
+    background-color: rgba(255, 168, 150, 0.25) !important;
+}
+
+.text-chili-primary {
+    color: var(--chili-primary) !important;
+}
+
+.text-chili-deep {
+    color: var(--chili-deep) !important;
+}
+
+.text-chili-soft {
+    color: var(--chili-soft) !important;
+}
+
+.btn-chili {
+    background-color: var(--chili-primary);
+    border-color: var(--chili-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-chili:hover, .btn-chili:focus {
+    background-color: var(--chili-dark);
+    border-color: var(--chili-dark);
+    color: #FFFFFF;
+}
+
+.btn-outline-chili {
+    border-color: var(--chili-primary);
+    color: var(--chili-primary);
+    font-weight: 600;
+}
+
+.btn-outline-chili:hover {
+    background-color: var(--chili-primary);
+    color: #FFFFFF;
+}
+
+.hero-pesindon {
+    background: linear-gradient(135deg, var(--chili-deep) 0%, var(--chili-dark) 60%, var(--chili-primary) 100%);
+    color: #FFFFFF;
+}
+
+.badge-chili-soft {
+    background-color: var(--chili-soft);
+    color: var(--chili-deep);
+    font-weight: 600;
+}
+
+.card-batik {
+    border: 1px solid rgba(56, 0, 10, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-batik:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(56, 0, 10, 0.12);
+}
+
+.sidebar-dashboard {
+    background-color: var(--chili-deep);
+    min-height: 100vh;
+    color: #FFFFFF;
+}
+
+.sidebar-dashboard .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+}
+
+.sidebar-dashboard .nav-link:hover,
+.sidebar-dashboard .nav-link.active {
+    background-color: var(--chili-primary);
+    color: #FFFFFF;
+}
+
+#map-sig {
+    height: 500px;
+    width: 100%;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    #map-sig {
+        height: 360px;
+    }
+}
